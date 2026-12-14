@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <mask id="v" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+      <rect width="64" height="64" fill="#fff"/>
+      <g transform="translate(8 7.4) scale(1)">
+        <path d="M15.6 17.2 L24 33.4 L32.4 17.2" fill="none" stroke="#000" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </mask>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="#183D32"/>
+  <g mask="url(#v)">
+    <path transform="translate(8 7.4)" d="M24 3C35.6 11 39.2 21.4 37.3 29.6C35.7 36.6 30.6 41.7 24 45C17.4 41.7 12.3 36.6 10.7 29.6C8.8 21.4 12.4 11 24 3Z" fill="#C9EF70"/>
+  </g>
+</svg>
