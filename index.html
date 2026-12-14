@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>VERDANT | Bring your space to life</title>
+    <meta name="description" content="VERDANT is a botanical lifestyle studio: sculptural indoor plants, designer planters, plant-care essentials and botanical gifts, chosen for spaces that feel more alive." />
+    <meta name="theme-color" content="#183D32" />
+    <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="VERDANT" />
+    <meta property="og:title" content="VERDANT | Bring your space to life" />
+    <meta property="og:description" content="Thoughtfully chosen plants and timeless botanical pieces for spaces that feel more alive." />
+    <meta property="og:image" content="/images/og/verdant-og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- Fetch the main faces with the page: otherwise headlines first wrap in a fallback font and jump (layout shift) when these swap in. -->
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="./node_modules/@fontsource/dm-serif-display/files/dm-serif-display-latin-400-normal.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="./node_modules/@fontsource/dm-serif-display/files/dm-serif-display-latin-400-italic.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="./node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2" />
+    <!-- The hero image only appears on the homepage, so it is only preloaded there. -->
+    <script>
+      // The site base is "/" locally and "/verdant-website/" on GitHub Pages (Vite fills it in).
+      ;(function (base) {
+        if (location.pathname !== base && location.pathname + '/' !== base) return
+        const l = document.createElement('link')
+        l.rel = 'preload'
+        l.as = 'image'
+        l.href = base + 'images/hero/hero-sunlit-atrium.webp'
+        l.imageSrcset = base + 'images/hero/hero-sunlit-atrium-sm.webp 720w, ' + base + 'images/hero/hero-sunlit-atrium.webp 1536w'
+        l.imageSizes = '100vw'
+        l.fetchPriority = 'high'
+        document.head.appendChild(l)
+      })('%BASE_URL%')
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>VERDANT needs JavaScript to show the shop. Please enable it to continue.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

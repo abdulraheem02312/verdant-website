@@ -1,0 +1,270 @@
+{
+  "categories/botanical-gifts": {
+    "w": 1536,
+    "h": 1024
+  },
+  "categories/designer-planters": {
+    "w": 1536,
+    "h": 1024
+  },
+  "categories/indoor-plants": {
+    "w": 1024,
+    "h": 1536
+  },
+  "categories/indoor-plants-wide": {
+    "w": 1536,
+    "h": 1024
+  },
+  "categories/plant-care": {
+    "w": 1254,
+    "h": 1254
+  },
+  "community/balcony-door": {
+    "w": 1024,
+    "h": 1536
+  },
+  "community/bathroom": {
+    "w": 1024,
+    "h": 1536
+  },
+  "community/bedroom": {
+    "w": 1024,
+    "h": 1536
+  },
+  "community/desk-nook": {
+    "w": 1254,
+    "h": 1254
+  },
+  "community/entryway": {
+    "w": 1254,
+    "h": 1254
+  },
+  "community/kitchen-shelf": {
+    "w": 1254,
+    "h": 1254
+  },
+  "editorial/fern-unfurl": {
+    "w": 1254,
+    "h": 1254
+  },
+  "editorial/leaf-macro": {
+    "w": 1536,
+    "h": 1024
+  },
+  "editorial/living-room": {
+    "w": 1536,
+    "h": 1024
+  },
+  "editorial/minimal-apartment": {
+    "w": 1024,
+    "h": 1536
+  },
+  "editorial/morning-window": {
+    "w": 1024,
+    "h": 1536
+  },
+  "editorial/office": {
+    "w": 1024,
+    "h": 1536
+  },
+  "editorial/plant-finder": {
+    "w": 1024,
+    "h": 1536
+  },
+  "editorial/reading-corner": {
+    "w": 1536,
+    "h": 1024
+  },
+  "hero/hero-sunlit-atrium": {
+    "w": 1536,
+    "h": 1024
+  },
+  "journal/glasshouse-bench": {
+    "w": 1536,
+    "h": 1024
+  },
+  "journal/reading-light": {
+    "w": 1536,
+    "h": 1024
+  },
+  "journal/styling-plants": {
+    "w": 1536,
+    "h": 1024
+  },
+  "journal/watering-guide": {
+    "w": 1536,
+    "h": 1024
+  },
+  "products/bird-of-paradise": {
+    "w": 1024,
+    "h": 1536
+  },
+  "products/bird-of-paradise-detail": {
+    "w": 614,
+    "h": 922
+  },
+  "products/boston-fern": {
+    "w": 1024,
+    "h": 1536
+  },
+  "products/boston-fern-detail": {
+    "w": 614,
+    "h": 922
+  },
+  "products/botanical-care-kit": {
+    "w": 1024,
+    "h": 1536
+  },
+  "products/botanical-care-kit-detail": {
+    "w": 614,
+    "h": 922
+  },
+  "products/brass-plant-mister": {
+    "w": 1024,
+    "h": 1536
+  },
+  "products/brass-plant-mister-detail": {
+    "w": 614,
+    "h": 922
+  },
+  "products/calathea-orbifolia": {
+    "w": 1024,
+    "h": 1536
+  },
+  "products/calathea-orbifolia-detail": {
+    "w": 614,
+    "h": 922
+  },
+  "products/ceramic-arc-planter": {
+    "w": 1024,
+    "h": 1536
+  },
+  "products/ceramic-arc-planter-detail": {
+    "w": 614,
+    "h": 922
+  },
+  "products/ficus-audrey": {
+    "w": 1024,
+    "h": 1536
+  },
+  "products/ficus-audrey-detail": {
+    "w": 614,
+    "h": 922
+  },
+  "products/long-spout-watering-can": {
+    "w": 1024,
+    "h": 1536
+  },
+  "products/long-spout-watering-can-detail": {
+    "w": 614,
+    "h": 922
+  },
+  "products/monstera-deliciosa": {
+    "w": 1024,
+    "h": 1536
+  },
+  "products/monstera-deliciosa-detail": {
+    "w": 614,
+    "h": 922
+  },
+  "products/new-leaf-gift-box": {
+    "w": 1024,
+    "h": 1536
+  },
+  "products/new-leaf-gift-box-detail": {
+    "w": 614,
+    "h": 922
+  },
+  "products/olive-tree": {
+    "w": 1024,
+    "h": 1536
+  },
+  "products/olive-tree-detail": {
+    "w": 614,
+    "h": 922
+  },
+  "products/parlor-palm": {
+    "w": 1024,
+    "h": 1536
+  },
+  "products/parlor-palm-detail": {
+    "w": 614,
+    "h": 922
+  },
+  "products/pilea-peperomioides": {
+    "w": 1024,
+    "h": 1536
+  },
+  "products/pilea-peperomioides-detail": {
+    "w": 614,
+    "h": 922
+  },
+  "products/ribbed-terracotta-pot": {
+    "w": 1024,
+    "h": 1536
+  },
+  "products/ribbed-terracotta-pot-detail": {
+    "w": 614,
+    "h": 922
+  },
+  "products/snake-plant-laurentii": {
+    "w": 1024,
+    "h": 1536
+  },
+  "products/snake-plant-laurentii-detail": {
+    "w": 614,
+    "h": 922
+  },
+  "products/travertine-plinth-planter": {
+    "w": 1024,
+    "h": 1536
+  },
+  "products/travertine-plinth-planter-detail": {
+    "w": 614,
+    "h": 922
+  },
+  "products/windowsill-trio": {
+    "w": 1024,
+    "h": 1536
+  },
+  "products/windowsill-trio-detail": {
+    "w": 614,
+    "h": 922
+  },
+  "products/zz-plant": {
+    "w": 1024,
+    "h": 1536
+  },
+  "products/zz-plant-detail": {
+    "w": 614,
+    "h": 922
+  },
+  "story/care-hands": {
+    "w": 1024,
+    "h": 1536
+  },
+  "story/cinematic-room": {
+    "w": 1536,
+    "h": 1024
+  },
+  "story/contact-studio": {
+    "w": 1536,
+    "h": 1024
+  },
+  "story/glasshouse-wide": {
+    "w": 1536,
+    "h": 1024
+  },
+  "story/greenhouse-studio": {
+    "w": 1024,
+    "h": 1536
+  },
+  "story/packing-bench": {
+    "w": 1024,
+    "h": 1536
+  },
+  "story/propagation": {
+    "w": 1024,
+    "h": 1536
+  }
+}

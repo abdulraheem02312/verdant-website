@@ -1,0 +1,10 @@
+node_modules
+dist
+*.tsbuildinfo
+*.log
+.DS_Store
+
+# Full-size source PNGs from image generation (about 120 MB). The site uses the
+# optimised WebP files in public/images, which are committed.
+assets-src
+assets-replaced
